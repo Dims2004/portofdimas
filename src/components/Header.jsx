@@ -6,6 +6,7 @@ import { useLanguage } from "../lib/LanguageContext";
 export const NAV = [
   { id: "about", key: "about" },
   { id: "skills", key: "skills" },
+  { id: "experience", key: "experience" },
   { id: "portfolio", key: "portfolio" },
 ];
 
