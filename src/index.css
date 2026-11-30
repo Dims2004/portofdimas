@@ -178,6 +178,22 @@ button { font-family: inherit; }
 .cert-btn:disabled { cursor: default; }
 .cert-btn img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
+/* ---------- experience ---------- */
+.experience { padding-bottom: 40px; }
+.exp-in { max-width: 740px; }
+.exp-list { display: flex; flex-direction: column; gap: 22px; margin: 0; padding: 0; list-style: none; }
+.exp-card { padding: 20px 24px; text-align: left; background: rgba(255, 255, 255, 0.55); border-left: 4px solid #000; border-bottom: 4px solid #000; }
+.exp-chip { display: inline-block; margin-bottom: 10px; padding: 3px 12px; background: #000; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.exp-card h3 { margin: 0 0 4px; font-size: 15px; font-weight: 800; line-height: 1.4; }
+.exp-org { margin: 0 0 4px; font-size: 12.5px; font-weight: 600; }
+.exp-period { margin: 0 0 10px; color: #666; font-size: 12px; }
+.exp-text { margin: 10px 0 0; font-size: 13px; line-height: 1.75; }
+.exp-bullets { margin: 10px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.75; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.exp-tags span { padding: 3px 12px; border: 2px solid #000; font-size: 11px; font-weight: 600; }
+.exp-thumbs { display: flex; gap: 12px; margin-top: 14px; }
+.exp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
 /* ---------- portfolio ---------- */
 .portfolio { background: var(--dark); }
 .portfolio-head { display: grid; place-items: center; padding: 78px 0; background: #555 center / cover no-repeat; }
@@ -372,7 +388,7 @@ button { font-family: inherit; }
 .mac-meta { display: flex; flex: 1; flex-direction: column; min-width: 0; }
 .mac-meta strong { overflow: hidden; font-size: 17px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; margin-bottom: 2px; }
 .mac-meta span { overflow: hidden; color: #98989d; font-size: 15px; text-overflow: ellipsis; white-space: nowrap; }
-.mac-wave { width: 24px; height: 22px; align-self: flex-start; margin-top: 6px; }
+.mac-wave { width: 24px; height: 22px; align-self: flex-start; margin-top: 6px; margin-right: 14px; }
 
 /* Progress Bar (Seek) */
 .mac-seek { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; }
@@ -394,6 +410,7 @@ button { font-family: inherit; }
 /* Ikon Samping (Star & Laptop) */
 .mac-ctrl .mac-side-btn { width: 36px; height: 36px; font-size: 22px; color: #98989d; }
 .mac-ctrl .mac-side-btn:hover { color: #fff; transform: scale(1.1); }
+.mac-ctrl .mac-side-btn.on { color: #f5c542; }
 
 /* Tombol Play/Prev/Next */
 .mac-ctrl button:not(.mac-side-btn) { width: 44px; height: 44px; font-size: 28px; }
@@ -404,17 +421,17 @@ button { font-family: inherit; }
 /* Tombol Close di Panel Dynamic Island */
 .mac-close-btn {
   position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 28px;
-  height: 28px;
+  top: 10px;
+  right: 10px;
+  width: 24px;
+  height: 24px;
   border: 0;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.1);
   color: #98989d;
   display: grid;
   place-items: center;
-  font-size: 12px;
+  font-size: 11px;
   cursor: pointer;
   transition: 0.2s;
   z-index: 10;
