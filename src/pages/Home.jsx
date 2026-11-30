@@ -6,6 +6,7 @@ import Skills from "../components/Skills";
 import Portfolio from "../components/Portfolio";
 import Contact from "../components/Contact";
 import { scrollToId } from "../components/Header";
+import Experience from "../components/Experience";
 
 export default function Home() {
   const { state } = useLocation();
@@ -24,6 +25,7 @@ export default function Home() {
       <div className="light-zone">
         <About />
         <Skills />
+        <Experience />
       </div>
       <Portfolio />
       <Contact />
