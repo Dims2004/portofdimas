@@ -523,3 +523,34 @@ button { font-family: inherit; }
 @media (max-width: 575px) {
   .not-found h2 { font-size: 72px; }
 }
+
+/* ---------- Experience: kiri-kanan, tengah tidak bolong ---------- */
+.experience .exp-in { max-width: 1100px; }           /* melebar, tidak lagi sempit */
+
+.experience .exp-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));  /* 2 kolom */
+  gap: 24px;
+  align-items: stretch;                              /* tinggi kartu kiri-kanan sama */
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+/* kalau jumlah kartu ganjil, kartu terakhir ditaruh di tengah */
+.experience .exp-list > .exp-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 12px);
+}
+
+/* isi kartu ditata kolom supaya tombol "Lihat detail" selalu rata di bawah */
+.experience .exp-card { display: flex; flex-direction: column; margin: 0; }
+.experience .exp-card .exp-actions { margin-top: auto; padding-top: 6px; }
+.experience .exp-card .exp-chip { align-self: flex-start; }
+
+/* HP & tablet kecil: kembali 1 kolom */
+@media (max-width: 768px) {
+  .experience .exp-list { grid-template-columns: 1fr; }
+  .experience .exp-list > .exp-card:last-child:nth-child(odd) { width: 100%; }
+}
