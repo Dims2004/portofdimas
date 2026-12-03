@@ -125,6 +125,20 @@ export const certificates = [
       issuer: "MTCNA",
     },
   },
+  {
+    slug: "AWS re/Start Program",
+    year: "2026",
+    tone: 19,
+    image: "certificates/Dimas Febrianto AWS.jpg",
+    id: {
+      title: "Sertifikat AWS re/Start",
+      issuer: "Orbit Future Academy",
+    },
+    en: {
+      title: "AWS re/Start Program Certificate of Completion",
+      issuer: "Orbit Future Academy",
+    },
+  },
 ];
 
 export const getCertificate = (cert, lang) => ({
